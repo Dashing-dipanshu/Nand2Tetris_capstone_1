@@ -35,4 +35,7 @@ Course: Nand to Tetris – I, School of Engineering & Technology, K.R. Mangalam 
 **Screenshot of the box in the CPU Emulator:** *(insert)*
 
 ## 5. One mistake and fix
-*(Write your own. Example: I first moved to the next row with `addr = addr + 1` instead of `+ 32`, so the box was drawn as a slanted line. A screen row is 32 words, so I changed it to `M=M+D` with D = 32.)*
+*
+Initially, I used `addr = addr + 1` instead of `addr = addr + 32` to move to the next screen row. Because of this mistake, the box was drawn incorrectly instead of forming a proper rectangle.
+
+I fixed this by changing the address increment to `addr = addr + 32`, because each screen row contains 32 memory words. After fixing it, the box was displayed correctly.*
