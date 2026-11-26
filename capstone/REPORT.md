@@ -1,6 +1,6 @@
 # Capstone Project: Make the Computer Draw a Box
 
-**Name:** ______________________  **Roll No.:** 2501730186  
+**Name:** Dipanshu Singh  **Roll No.:** 2501730186  
 **Personal number K = 86**  
 Course: Nand to Tetris – I, School of Engineering & Technology, K.R. Mangalam University
 
